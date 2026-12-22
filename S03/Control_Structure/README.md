@@ -1,18 +1,33 @@
-## Getting Started
+# Right-Angled Triangle Pattern
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Objective
+Write a Java program using nested loops to print a right-angled triangle of asterisks (`*`).
 
-## Folder Structure
+## Technologies
+- Java
+- VS Code
 
-The workspace contains two folders by default, where:
+## Sample Input
+```text
+5
+```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Expected Output
+```text
+*
+**
+***
+****
+*****
+```
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Concepts Used
+- Nested for loops
+- User input using Scanner
+- Java methods
+- Javadoc comments
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## How to Run
+1. Compile the Java program using `javac`.
+2. Run the program using `java`.
+3. Enter the number of rows.
