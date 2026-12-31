@@ -1,0 +1,9 @@
+# Compiled Java files
+*.class
+out/
+
+# Generated Javadoc
+docs/
+
+# VS Code settings
+.vscode/
