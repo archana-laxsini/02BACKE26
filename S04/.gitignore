@@ -1,0 +1,13 @@
+# Java compiled files
+*.class
+out/
+bin/
+
+# VS Code
+.vscode/
+
+# Javadoc
+doc/
+
+# Temporary files
+*.log
